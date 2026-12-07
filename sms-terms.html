@@ -30,34 +30,35 @@
 <style>
 /* ── SMS TERMS PAGE ── */
 .st-hero{padding:72px 44px 56px;text-align:left;position:relative}
-.st-hero h1{font-family:'DM Serif Display',serif;font-size:clamp(32px,4vw,52px);color:#fff;margin:12px 0 10px;line-height:1.1}
-.st-meta{font-size:12px;color:rgba(150,180,255,0.45);letter-spacing:0.08em;margin-top:8px}
+.st-hero h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(28px,4vw,42px);font-weight:700;color:#fff;margin:12px 0 10px;line-height:1.1}
+.st-meta{font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#888;letter-spacing:0.08em;margin-top:8px}
 
 .st-body{max-width:820px;margin:0 auto;padding:64px 44px 96px}
-.st-body h2{font-family:'DM Serif Display',serif;font-size:22px;color:var(--text-dark);margin:52px 0 14px;padding-bottom:10px;border-bottom:2px solid rgba(48,96,208,0.2)}
-.st-body h3{font-size:15px;font-weight:700;color:var(--text-dark);margin:28px 0 10px;font-family:'Syne',sans-serif;letter-spacing:0.03em}
-.st-body p{margin-bottom:18px;font-size:15px;color:var(--text-mid);line-height:1.8}
+.st-body{font-family:Georgia,serif}
+.st-body h2{font-family:Arial,Helvetica,sans-serif;font-size:22px;color:#0d0d0d;margin:52px 0 14px;padding-bottom:10px;border-bottom:2px solid #c8a96e}
+.st-body h3{font-size:16px;font-weight:700;color:#333;margin:28px 0 10px;font-family:Arial,Helvetica,sans-serif}
+.st-body p{margin-bottom:18px;font-size:16px;color:#555;line-height:1.8}
 .st-body ul{margin:10px 0 20px 28px}
-.st-body ul li{margin-bottom:8px;font-size:15px;color:var(--text-mid);line-height:1.7}
-.st-body a{color:var(--blue);text-decoration:underline}
+.st-body ul li{margin-bottom:8px;font-size:16px;color:#555;line-height:1.7}
+.st-body a{color:#c8a96e;text-decoration:underline}
 
 /* Quick reference grid */
-.st-qr-box{background:#0d1020;color:#fff;padding:34px 38px;border-radius:6px;margin:32px 0;border:0.5px solid rgba(48,96,208,0.2)}
-.st-qr-box h3{font-family:'Syne',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.25em;text-transform:uppercase;color:rgba(106,171,255,0.6);margin:0 0 20px}
+.st-qr-box{background:#0d0d0d;color:#fff;padding:34px 38px;border-radius:4px;margin:32px 0}
+.st-qr-box h3{font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#c8a96e;margin:0 0 20px}
 .st-qr-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}
-.st-qr-grid label{display:block;font:700 0.72rem 'Syne',sans-serif;color:rgba(100,160,255,0.45);letter-spacing:0.07em;text-transform:uppercase;margin-bottom:4px}
-.st-qr-grid span{font:700 1rem 'Syne',sans-serif;color:#fff}
+.st-qr-grid label{display:block;font:700 0.72rem Arial,Helvetica,sans-serif;color:#888;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:4px}
+.st-qr-grid span{font:700 1rem Arial,Helvetica,sans-serif;color:#fff}
 
 /* Stop callout */
-.st-callout{background:rgba(48,96,208,0.05);border-left:4px solid var(--blue);padding:22px 26px;margin:28px 0;border-radius:0 4px 4px 0}
-.st-callout strong{display:block;margin-bottom:8px;font-family:'Syne',sans-serif;font-size:13px;font-weight:700;color:var(--text-dark)}
+.st-callout{background:#f9f5ee;border-left:4px solid #c8a96e;padding:22px 26px;margin:28px 0;border-radius:0 4px 4px 0}
+.st-callout strong{display:block;margin-bottom:8px;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;color:#0d0d0d}
 .st-callout p{margin:0;font-size:14px;color:var(--text-mid);line-height:1.75}
 
 /* Dark contact box */
-.st-dark-box{background:#0d1020;color:#fff;padding:34px 38px;border-radius:6px;margin:40px 0;border:0.5px solid rgba(48,96,208,0.2)}
-.st-dark-box h3{font-family:'Syne',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.25em;text-transform:uppercase;color:rgba(106,171,255,0.6);margin-bottom:16px}
-.st-dark-box p,.st-dark-box a{color:rgba(200,220,255,0.65);font-size:14px;line-height:1.75;margin-bottom:6px}
-.st-dark-box a{color:rgba(106,171,255,0.8)}
+.st-dark-box{background:#0d0d0d;color:#fff;padding:34px 38px;border-radius:4px;margin:40px 0}
+.st-dark-box h3{font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#c8a96e;margin-bottom:14px}
+.st-dark-box p,.st-dark-box a{color:#fff;font-size:14px;line-height:1.75;margin-bottom:6px}
+.st-dark-box a{color:#c8a96e}
 
 .st-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(48,96,208,0.1);color:var(--blue);font-size:9px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:20px;border:0.5px solid rgba(48,96,208,0.25);margin-bottom:4px}
 .st-dark-box strong{color:#fff}
@@ -283,7 +284,7 @@
     <a href="https://www.youtube.com/@sidartifax" target="_blank" rel="noopener noreferrer"><i class="ti ti-brand-youtube"></i></a>
   </div>
   <div class="foot-right">
-    <div class="foot-copy">© 2026 Moor Graphix &nbsp;·&nbsp; <a href="privacy-policy.html" style="color:rgba(100,160,255,0.5);text-decoration:none">Privacy Policy</a> &nbsp;·&nbsp; <a href="sms-terms.html" style="color:rgba(100,160,255,0.5);text-decoration:none">SMS Terms</a></div>
+    <div class="foot-copy">© 2026 Moor Graphix &nbsp;·&nbsp; <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="sms-terms.html">SMS Terms</a> &nbsp;·&nbsp; <a href="contact.html">Contact</a></div>
     <div class="foot-tagline">"Graphic design is the masterful syncopation of text and images."</div>
   </div>
 </footer>
